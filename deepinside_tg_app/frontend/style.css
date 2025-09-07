@@ -1,0 +1,77 @@
+:root {
+    --tg-theme-bg-color: #ffffff;
+    --tg-theme-text-color: #222222;
+    --tg-theme-button-color: #ff5c5c;
+    --tg-theme-secondary-bg-color: #f0f0f0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: var(--tg-theme-text-color);
+    background-color: var(--tg-theme-bg-color);
+    padding: 10px;
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    color: var(--tg-theme-button-color);
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+    padding: 10px 0;
+}
+
+.product-item {
+    background-color: var(--tg-theme-secondary-bg-color);
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.product-image {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.product-item h3 {
+    font-size: 1em;
+    margin: 5px 0;
+}
+
+.product-item p {
+    font-size: 0.9em;
+    margin: 5px 0;
+    flex-grow: 1;
+}
+
+.product-price {
+    font-weight: bold;
+    color: var(--tg-theme-button-color);
+    margin: 5px 0;
+}
+
+.add-to-cart-btn {
+    background-color: var(--tg-theme-button-color);
+    color: #ffffff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: auto;
+}
+
+#user-info {
+    display: none; /* Hiding this for now to focus on products */
+}
